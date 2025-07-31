@@ -1,0 +1,14 @@
+#Movie ticket price based on age: $12 for adults (18 and over), $8 for children,
+#Everyone gets discount on Wednesday.
+
+age = int(input("Enter person's age: "))
+day = input("Enter day name: ")
+
+price = 12 if age >= 18 else 8 #for price condition
+
+if day == "Wednesday": #for price condition
+    price = price - 2
+else:
+    print(price)
+
+print("Price of movie ticket is $", price)
