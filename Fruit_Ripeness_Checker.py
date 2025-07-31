@@ -1,7 +1,7 @@
 #Determine if a fruit is ripe, overripe, or unripe based on its color.
 #Banana: Green - Unripe, Yellow - Ripe, Brown - Overripe
 
-fruit = input("Enter fruit name: ")
+fruit = input("Enter fruit Name: ")
 
 if fruit == "Banana":
     fruit_color = input("Enter fruit color: ")
