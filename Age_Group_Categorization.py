@@ -8,3 +8,5 @@ elif 20 <= age <=59:
     print("The person is a Adult.")
 else:
     print("The person is a Senior.")
+print("Person classification done for today.")
+
