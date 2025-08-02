@@ -24,3 +24,4 @@ def sum(a, b):
     print(sum)
 
 sum(1,2)
+sum(2, 89)
