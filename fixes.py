@@ -6,15 +6,15 @@ def student(score):
         print("Please check your score again.")
         exit()  # if score greater than 100 than exit.
     elif 90 < score < 100:
-        print("Student grade is A")
+       grade = "A"
     elif 80 < score < 89:
-        print("Student grade is B")
+        grade = "B"
     elif 70 < score < 79:
-        print("Student grade is C")
+        grade = "C"
     elif 60 < score < 69:
-        print("Student grade is D")
+        grade = "D"
     else:
-        print("Student grade is F")
-    print("Done with grading system.")
+        grade = "F"
+    print(f"Student {score} score, so grade {grade}")
 
 student(int(input("Enter student score: ")))
