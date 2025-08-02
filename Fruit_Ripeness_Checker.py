@@ -11,5 +11,8 @@ if fruit == "Banana":
         print("Fruit is ripe.")
     elif fruit_color == "Brown":
         print("Fruit is overripe.")
+    elif fruit_color == "White":
+        print("Fruit is overripe.")
+
 else:
     print("Fruit is good to eat.")
