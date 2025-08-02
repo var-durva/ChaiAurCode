@@ -23,4 +23,5 @@ def person(age):
     print("Person classification done for today.")
 
 person(int(input("Enter person's age: ")))
+print("Thank you for your help.")
 
