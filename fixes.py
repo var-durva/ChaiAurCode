@@ -19,6 +19,7 @@ def student(score):
 
 student(int(input("Enter student score: ")))
 
+
 def sum(a, b):
     sum = a+b
     print(sum)
@@ -26,3 +27,4 @@ def sum(a, b):
 sum(1,2)
 sum(2, 89)
 sum(333, -567)
+sum(22, 67)
