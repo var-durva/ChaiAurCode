@@ -17,3 +17,4 @@ elif 60 < score < 69:
     print("Student grade is D")
 else:
     print("Student grade is F")
+print("Done with grading system.")
