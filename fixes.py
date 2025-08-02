@@ -26,6 +26,7 @@ def sum(a, b):
 sum(1,2)
 sum(2, 89)
 sum(333, -567)
+
 sum(23, 78)
 
 def multi(b, c):
@@ -33,3 +34,4 @@ def multi(b, c):
     print(multi)
 
 multi(10, 70)
+
