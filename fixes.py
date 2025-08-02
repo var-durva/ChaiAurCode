@@ -18,3 +18,11 @@ def student(score):
     print(f"Student {score} score, so grade {grade}")
 
 student(int(input("Enter student score: ")))
+
+def sum(a, b):
+    sum = a+b
+    print(sum)
+
+sum(1,2)
+sum(2, 89)
+sum(333, -567)
