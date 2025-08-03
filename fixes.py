@@ -34,4 +34,5 @@ def multi(b, c):
     print(multi)
 
 multi(10, 70)
+multi(2322, 767098)
 
