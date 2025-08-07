@@ -10,5 +10,6 @@ def pwd(char):
         pwd = "Strong"
 
 pwd(6)
+pwd(7)
 
 
