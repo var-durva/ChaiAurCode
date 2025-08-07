@@ -8,8 +8,10 @@ def pwd(char):
         pwd = "Medium"
     else:
         pwd = "Strong"
+    print(f"{char} chars Password is {pwd}")
 
 pwd(6)
 pwd(7)
+pwd(14)
 
 
