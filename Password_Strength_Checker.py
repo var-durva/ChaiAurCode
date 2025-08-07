@@ -13,5 +13,6 @@ def pwd(char):
 pwd(6)
 pwd(7)
 pwd(14)
+pwd(23)
 
 
